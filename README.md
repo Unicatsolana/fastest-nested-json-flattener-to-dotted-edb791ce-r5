@@ -5,8 +5,9 @@
 [![reward](https://make.fun/badge/u-bryanphan-fastest-nested-json-flattener-to-dotted-edb791ce/Unicatsolana/fastest-nested-json-flattener-to-dotted-edb791ce-r5/reward.svg)](https://make.fun/bounty/u-bryanphan-fastest-nested-json-flattener-to-dotted-edb791ce?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-fastest-nested-json-flattener-to-dotted-edb791ce)
 
 Flattens a JSON array of objects into a dotted-column CSV table, built for
-least CPU time. `main.ts` is a one-line CommonJS trampoline
-(`require('./main.cjs')`); the program is `main.cjs` (Node.js standard
+least CPU time. `main.ts` is a CommonJS trampoline
+(`require('./main.cjs')`, with the method notes in its header comment);
+the program is `main.cjs` (Node.js standard
 library only), so a run skips both ESM loading and type-stripping the
 program.
 
